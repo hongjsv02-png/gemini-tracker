@@ -1,0 +1,6 @@
+questions.json
+images/
+node_modules/
+.claude/
+__pycache__/
+*.pyc
